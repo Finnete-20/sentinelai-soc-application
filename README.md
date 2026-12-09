@@ -510,7 +510,6 @@ The existing README reported the following results:
 }
 ```
 
-These are historical README figures and should be confirmed against the latest generated `report.json` before being presented as final results.
 
 ### Evaluation Metrics
 
@@ -525,7 +524,7 @@ These are historical README figures and should be confirmed against the latest g
 | True Negatives | Safe cases correctly identified. |
 | False Negatives | Malicious cases incorrectly classified as safe. |
 
-The evaluation implementation should be reviewed to confirm how suspicious cases are treated and whether the evaluation is binary or multiclass.
+
 
 ### Evaluation Improvements
 
