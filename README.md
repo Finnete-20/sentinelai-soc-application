@@ -160,7 +160,7 @@ This architecture is intended to support autonomous investigation rather than a 
 | Security knowledge | MITRE ATT&CK |
 | Agent integration | MCP tools |
 
-The configured model name should be verified against the current backend settings before documenting a specific model version.
+
 
 ---
 
