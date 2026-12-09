@@ -283,7 +283,6 @@ IP reputation findings must be interpreted in context. An IP address appearing i
 - Investigation timeline.
 - Recommended actions.
 
-The available tool definitions in the backend remain the source of truth for the exact registered tool names and capabilities.
 
 ---
 
@@ -319,7 +318,7 @@ Provides a knowledge base of adversary tactics and techniques.
 
 Provides historical context from previous investigations where relevant.
 
-**Important:** Missing intelligence records must not automatically be interpreted as evidence of safety. Additionally, separate indicators must not be treated as related unless the investigation establishes a supported relationship between them.
+
 
 ---
 
